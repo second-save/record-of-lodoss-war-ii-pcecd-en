@@ -12,6 +12,8 @@ Soft, 1994): the English text and the tools that build the patch.
 | ![Potions](docs/img/shop2.png) | ![Camp menu](docs/img/camp.png) |
 | ![Battle](docs/img/battle.png) | ![Battle](docs/img/battle2.png) |
 
+**Trailer:** [youtu.be/PWR6J5uwGRM](https://youtu.be/PWR6J5uwGRM)
+
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository
 holds no game data: you need your own dump of the Japanese disc.
 
